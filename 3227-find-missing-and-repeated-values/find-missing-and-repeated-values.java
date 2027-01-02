@@ -20,7 +20,7 @@ class Solution {
                 else dup = num;
             }
         }
-        for(int i=1;i<max;i++){
+        for(int i=1;i<freq.length;i++){
             if(freq[i]==false) return new int[]{dup,i};
         }
        
